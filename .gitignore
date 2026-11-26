@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Seus textos, o dataset gerado e os modelos treinados ficam fora do git:
+# são grandes e são seus.
+dados/*
+!dados/LEIAME.md
+conjuntos/
+processado/
+checkpoints/
+
+# Preferências locais do Claude Code
+.claude/settings.local.json
